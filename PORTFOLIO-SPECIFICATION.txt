@@ -1,0 +1,26 @@
+PORTFOLIO IMPLEMENTATION SPECIFICATION
+
+Stack: Next.js App Router + React + TypeScript + CSS
+Primary profile: Hari Prasanth A
+Positioning: Aspiring Java Full Stack Developer
+Core technologies: Java, Spring Boot, React.js, REST APIs, MySQL, MongoDB
+
+Pages:
+1. Home — full portfolio overview
+2. About — profile, skills, certifications, learning roadmap
+3. Experience — internship details
+4. Projects — filterable project directory
+5. Project Detail — dynamic route for every project
+6. Contact — contact details and validated form
+
+Functional requirements implemented:
+- Responsive navigation and mobile menu
+- Dark/light theme
+- Resume download
+- Dynamic role rotation
+- Scroll reveal animation
+- Reusable data-driven components
+- Contact API validation
+- Optional Resend integration
+- SEO metadata, sitemap, robots, Open Graph image
+- Accessible labels and reduced-motion support

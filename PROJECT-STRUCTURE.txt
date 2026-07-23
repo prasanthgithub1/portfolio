@@ -1,0 +1,54 @@
+hari-prasanth-ai-portfolio-nextjs/
+├── data/
+│   └── .gitkeep
+├── public/
+│   ├── resume/
+│   │   ├── Hari_Prasanth_ATS_Resume.pdf
+│   │   └── Hari_Prasanth_ATS_Resume.docx
+│   ├── favicon.svg
+│   └── og-image.svg
+├── src/
+│   ├── app/
+│   │   ├── about/page.tsx
+│   │   ├── api/contact/route.ts
+│   │   ├── contact/page.tsx
+│   │   ├── experience/page.tsx
+│   │   ├── projects/
+│   │   │   ├── [slug]/page.tsx
+│   │   │   └── page.tsx
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   ├── not-found.tsx
+│   │   ├── page.tsx
+│   │   ├── robots.ts
+│   │   └── sitemap.ts
+│   ├── components/
+│   │   ├── AppLoader.tsx
+│   │   ├── ArchitectureFlow.tsx
+│   │   ├── ContactForm.tsx
+│   │   ├── CursorGlow.tsx
+│   │   ├── Footer.tsx
+│   │   ├── Hero.tsx
+│   │   ├── HeroSystem.tsx
+│   │   ├── HomeSections.tsx
+│   │   ├── Icons.tsx
+│   │   ├── Navigation.tsx
+│   │   ├── PageTransition.tsx
+│   │   ├── ProjectCard.tsx
+│   │   ├── ProjectExplorer.tsx
+│   │   ├── Reveal.tsx
+│   │   ├── SectionHeading.tsx
+│   │   ├── SkillsUniverse.tsx
+│   │   └── ThemeToggle.tsx
+│   ├── data/portfolio.ts
+│   └── lib/site.ts
+├── .env.example
+├── .gitignore
+├── CONTENT-VERIFICATION.md
+├── next-env.d.ts
+├── next.config.ts
+├── package.json
+├── PORTFOLIO-SPECIFICATION.txt
+├── README.md
+├── TEST-REPORT.md
+└── tsconfig.json
